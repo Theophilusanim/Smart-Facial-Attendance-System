@@ -1,0 +1,41 @@
+# Smart Attendance System Development Steps
+
+## 1. Project Setup
+- Define requirements and architecture
+- Create folder structure and starter files
+- Set up virtual environment and install dependencies (PyQt5, OpenCV, firebase-admin)
+DONE
+
+## 2. UI Foundation
+- Build main window layout with navigation and camera preview
+- Add placeholder windows for registration, attendance, logs, and settings
+DONE
+
+## 3. Camera Integration
+- Implement CameraService for webcam access
+- Connect camera feed to the main window UI
+- Test live video preview
+DONE
+
+## 4. Face Detection
+- Integrate OpenCV face detection in the camera feed
+- Draw rectangles around detected faces in real-time
+DONE
+
+## 5. Registration Module
+- Build registration window UI
+- Capture employees info and face image
+- Extract and save face encodings (locally or to Firebase)
+
+## 6. Attendance Module
+- Build attendance window UI
+- Recognize faces in real-time
+- Mark attendance for recognized employees 
+- Prevent duplicate attendance in a session
+
+## 7. Logs and Settings
+- Implement logs window to view attendance by date, employees, or department 
+- Implement settings window for camera and system configuration
+
+
+

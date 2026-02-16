@@ -1,0 +1,6 @@
+# Skipped Steps Log
+
+- [ ] Face encoding extraction and employees info saving (for recognition) is currently skipped.
+- Reminder: You must complete this step (extract and save face encodings for each registered student) before implementing face recognition and automated attendance marking.
+
+
